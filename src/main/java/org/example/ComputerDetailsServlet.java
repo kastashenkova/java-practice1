@@ -57,7 +57,7 @@ public class ComputerDetailsServlet extends HttpServlet {
         out.println("<tr><td>Architecture</td><td>" + System.getProperty("os.arch") + "</td></tr>");
         out.println("<tr><td>User</td><td>" + System.getProperty("user.name") + "</td></tr>");
         out.println("<tr><td>CPU cores</td><td>" + cpu + "</td></tr>");
-        String cpuLoadStr = cpuLoad < 0 ? "N/A" : String.format("%.1f%%", cpuLoad * 100);
+        String cpuLoadStr = cpuLoad < 0 ? "N/A" : String.format("%.1f%%", cpuLoad);
         out.println("<tr><td>CPU Load</td><td>" + cpuLoadStr + "</td></tr>");
         out.println("<tr><td>Total RAM</td><td>" + totalRam + " MB</td></tr>");
         out.println("<tr><td>Free RAM</td><td>" + freeRam + " MB</td></tr>");
